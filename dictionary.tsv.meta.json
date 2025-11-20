@@ -1,0 +1,6 @@
+{
+  "use_stopwords": true,
+  "use_stemmer": true,
+  "stopwords_path": "stopwords.txt",
+  "source": "cacm.all"
+}
